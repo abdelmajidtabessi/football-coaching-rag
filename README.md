@@ -1,3 +1,15 @@
+<!-- Portfolio summary -->
+
+# Football Coaching Assistant — Retrieval-Augmented Generation
+
+> A source-grounded question-answering application that retrieves relevant passages from coaching manuals and returns answers with document and page references.
+
+**Focus:** Generative AI · RAG · LangChain · multilingual-e5 embeddings · Chroma · Groq/Ollama · Streamlit
+
+The pipeline covers document ingestion, chunking, vector indexing, retrieval, context assembly, and grounded answer generation. Existing setup instructions and design details are retained below.
+
+---
+
 # Football Coaching Assistant (RAG)
 
 A question-answering app that answers **only** from three public coaching manuals and shows its sources (document + page).
